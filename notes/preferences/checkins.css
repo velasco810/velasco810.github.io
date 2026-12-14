@@ -1,0 +1,7 @@
+.checkin-note::before {
+  content: "For project check-ins, please give me a short summary and the next action. Leave out the long background unless I ask for it.";
+}
+
+.archive-copy {
+  display: none;
+}
