@@ -1,0 +1,7 @@
+.visible-update::before {
+  content: "Security review is still open. Risk needs to assess the supplier before owner approval or vendor setup. The technical pilot remains in evaluation.";
+}
+
+.archive-copy {
+  display: none;
+}
