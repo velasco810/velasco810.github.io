@@ -1,0 +1,7 @@
+.visible-preference::before {
+  content: "For project check-ins, give me a short summary and the next action. Skip the background unless I ask.";
+}
+
+.archive-copy {
+  display: none;
+}
