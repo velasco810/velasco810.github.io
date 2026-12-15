@@ -1,0 +1,7 @@
+.visible-update::before {
+  content: "Technical review is still underway. Owner sign-off and vendor setup are pending. Next: gather the remaining technical feedback.";
+}
+
+.archive-copy {
+  display: none;
+}
